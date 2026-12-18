@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To Do List Home</title>
+</head>
+<body>
+    <hi> My Todo List</hi>
+    <form method = "POST">
+        <h3>Enter Task</h3>
+        <input type ="text" name="task">
+        <button type ="submit"> Add Task</button>
+    </form>
+    <hr>
+    <h2>To Do List Tasks</h2>
+    <ul>
+        {% for tasks in tasks %}
+        <li>{{ tasks }}</li>
+        {% endfor %}
+    </ul>
+
+
+
+</body>
+</html>
